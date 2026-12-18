@@ -1,5 +1,14 @@
 [
   {
+    "bill_id": "PRC_BE7E6788269641CDAE48BD48C2265D",
+    "bill_name": "전기통신사업법 일부개정법률안",
+    "field": "COMMITTEE_DT",
+    "label": "위원회 의결",
+    "old": "",
+    "new": "2026-12-17",
+    "detected": "2026-12-18"
+  },
+  {
     "bill_id": "PRC_M2L6L0K8I0J3Q1S8Q0Q4O5N0O6W4W1",
     "bill_name": "전기통신사업법 일부개정법률안",
     "field": "COMMITTEE_DT",
@@ -439,14 +448,5 @@
     "old": "",
     "new": "2026-08-06",
     "detected": "2026-08-07"
-  },
-  {
-    "bill_id": "PRC_L2M6U0S7T1R0S1Q3R4Z1X2Y9W9X5V4",
-    "bill_name": "전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 일부개정법률안",
-    "field": "COMMITTEE_DT",
-    "label": "위원회 의결",
-    "old": "",
-    "new": "2026-07-24",
-    "detected": "2026-07-25"
   }
 ]
