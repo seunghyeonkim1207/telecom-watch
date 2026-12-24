@@ -1,5 +1,14 @@
 [
   {
+    "bill_id": "PRC_A370BDF84EC245E8A8661DF3B43134",
+    "bill_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
+    "field": "COMMITTEE_DT",
+    "label": "위원회 의결",
+    "old": "",
+    "new": "2026-12-23",
+    "detected": "2026-12-24"
+  },
+  {
     "bill_id": "PRC_7BD9DBF820784B6FB7B9E47E64628A",
     "bill_name": "정보통신기반 보호법 일부개정법률안",
     "field": "COMMITTEE_DT",
@@ -438,15 +447,6 @@
     "label": "처리 결과",
     "old": "",
     "new": "대안반영폐기",
-    "detected": "2026-08-24"
-  },
-  {
-    "bill_id": "PRC_V2V5R1P1Q2O7P1N2O0V9W5V2T9T7S7",
-    "bill_name": "전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 일부개정법률안",
-    "field": "PROC_DT",
-    "label": "본회의 의결",
-    "old": "",
-    "new": "2026-08-20",
     "detected": "2026-08-24"
   }
 ]
