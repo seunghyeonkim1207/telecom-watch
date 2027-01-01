@@ -1,5 +1,23 @@
 [
   {
+    "bill_id": "PRC_DD16E8F5086A4FC08051F5ED83917C",
+    "bill_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
+    "field": "COMMITTEE_DT",
+    "label": "위원회 의결",
+    "old": "",
+    "new": "2026-12-31",
+    "detected": "2027-01-01"
+  },
+  {
+    "bill_id": "PRC_6746EE684B014B629882F39913276E",
+    "bill_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
+    "field": "COMMITTEE_DT",
+    "label": "위원회 의결",
+    "old": "",
+    "new": "2026-12-31",
+    "detected": "2027-01-01"
+  },
+  {
     "bill_id": "PRC_8568169EFD3E4CF78E4E419E5CE020",
     "bill_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
     "field": "COMMITTEE_DT",
@@ -430,23 +448,5 @@
     "old": "",
     "new": "2026-09-07",
     "detected": "2026-09-08"
-  },
-  {
-    "bill_id": "PRC_H2H6G0E7F2D9E1Z7A4Y5X4X1V3W9E7",
-    "bill_name": "방송통신발전 기본법 일부개정법률안",
-    "field": "COMMITTEE_DT",
-    "label": "위원회 의결",
-    "old": "",
-    "new": "2026-09-01",
-    "detected": "2026-09-03"
-  },
-  {
-    "bill_id": "PRC_V2V6U0C8C0B6B1A2A2Y1H5H6F0G4E2",
-    "bill_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
-    "field": "COMMITTEE_DT",
-    "label": "위원회 의결",
-    "old": "",
-    "new": "2026-08-27",
-    "detected": "2026-08-28"
   }
 ]
